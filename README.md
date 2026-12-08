@@ -8,7 +8,7 @@
 Откройте **PowerShell** (Win + R → `powershell` → Enter) и выполните:
 
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -Command "irm https://github.com/Ydjin1984/Argus-RU/raw/main/install.ps1 -OutFile $env:TEMPargus-install.ps1; & $env:TEMPargus-install.ps1"
+powershell -NoProfile -ExecutionPolicy Bypass -Command "irm https://github.com/Ydjin1984/Argus-RU/raw/main/install.ps1 -OutFile $env:TEMP\argus-install.ps1; & $env:TEMP\argus-install.ps1"
 ```
 
 Если удобнее короткая запись:
@@ -35,11 +35,11 @@ powershell -c "iwr https://github.com/Ydjin1984/Argus-RU/raw/main/install.ps1 -O
 ## Параметры
 
 ```powershell
-& "$env:TEMPargus-install.ps1" -NoAutostart    # без автозапуска
-& "$env:TEMPargus-install.ps1" -NoShortcuts    # без ярлыков
-& "$env:TEMPargus-install.ps1" -NoLaunch       # не запускать после установки
-& "$env:TEMPargus-install.ps1" -KeepSettings   # не менять язык (оставить системный)
-& "$env:TEMPargus-install.ps1" -Version 0.8.0  # конкретная версия
+& "$env:TEMP\argus-install.ps1" -NoAutostart    # без автозапуска
+& "$env:TEMP\argus-install.ps1" -NoShortcuts    # без ярлыков
+& "$env:TEMP\argus-install.ps1" -NoLaunch       # не запускать после установки
+& "$env:TEMP\argus-install.ps1" -KeepSettings   # не менять язык (оставить системный)
+& "$env:TEMP\argus-install.ps1" -Version 0.8.0  # конкретная версия
 ```
 
 ## Удаление
