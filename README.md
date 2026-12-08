@@ -47,7 +47,7 @@ powershell -c "iwr https://github.com/Ydjin1984/Argus-RU/raw/main/install.ps1 -O
 Через «Параметры → Приложения → Argus → Удалить» либо:
 
 ```powershell
-irm https://github.com/Ydjin1984/Argus-RU/raw/main/uninstall.ps1 -OutFile $env:TEMPargus-uninstall.ps1; & $env:TEMPargus-uninstall.ps1
+irm https://github.com/Ydjin1984/Argus-RU/raw/main/uninstall.ps1 -OutFile $env:TEMP\argus-uninstall.ps1; & $env:TEMP\argus-uninstall.ps1
 ```
 
 Настройки и история сохраняются; `-PurgeData` удаляет и их.
@@ -66,6 +66,11 @@ irm https://github.com/Ydjin1984/Argus-RU/raw/main/uninstall.ps1 -OutFile $env:T
 - Это portable-сборка, поэтому встроенное обновление недоступно: новая версия ставится
   повторным запуском установщика с `-Version`.
 - SHA-256 сверяется с контрольной суммой официального релиза.
+
+## Репозитории
+
+- **Установка** (этот репозиторий): https://github.com/Ydjin1984/Argus-RU
+- **Исходный код проекта**: https://github.com/Ydjin1984/Argus
 
 ## Источник и лицензия
 
