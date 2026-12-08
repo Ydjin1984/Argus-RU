@@ -207,7 +207,7 @@ if (-not $NoLaunch) {
     Write-Step 'Запуск'
     Start-Process -FilePath $ExePath -WorkingDirectory $AppDir | Out-Null
     Start-Sleep -Seconds 4
-    $proc = Get-Process argus -ErrorAction SilentlyContinue | Select-Object -First 1
+    $proc = Get-Process argus, argus-admin, argus-taskmgr-ui -ErrorAction SilentlyContinue | Select-Object -First 1
     if ($proc) { Write-Ok "Argus работает (PID $($proc.Id))" } else { Write-Warn 'Процесс не найден — запустите вручную.' }
 }
 
