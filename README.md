@@ -11,10 +11,10 @@
 powershell -NoProfile -ExecutionPolicy Bypass -Command "irm https://github.com/Ydjin1984/Argus-RU/raw/main/install.ps1 -OutFile $env:TEMPargus-install.ps1; & $env:TEMPargus-install.ps1"
 ```
 
-Короткий вариант (то же самое):
+Если удобнее короткая запись:
 
 ```powershell
-irm https://github.com/Ydjin1984/Argus-RU/raw/main/install.ps1 | iex
+powershell -c "iwr https://github.com/Ydjin1984/Argus-RU/raw/main/install.ps1 -OutFile $env:TEMP\a.ps1; & $env:TEMP\a.ps1"
 ```
 
 После установки Argus запустится и появится в трее. При следующем входе в Windows он
